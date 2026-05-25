@@ -143,3 +143,4 @@ C:\Assignment 3 Web\obj\Debug\net10.0\refint\Assignment 3 Web.dll
 C:\Assignment 3 Web\obj\Debug\net10.0\Assignment 3 Web.pdb
 C:\Assignment 3 Web\obj\Debug\net10.0\Assignment 3 Web.genruntimeconfig.cache
 C:\Assignment 3 Web\obj\Debug\net10.0\ref\Assignment 3 Web.dll
+C:\Assignment 3 Web\obj\Debug\net10.0\Assignment 3 Web.sourcelink.json
